@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity 1</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: rgb(190, 135, 35);
+        }
+
+        .nav {
+            background-color: goldenrod;
+            text-align: center;
+            /* margin: 0.5rem; */
+            padding: 0.7rem;
+            font-family: sans-serif;
+            font-weight: bolder;
+            color: white;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0px 0.5rem;
+        }
+
+        .nav img {
+            width: 100px;
+        }
+
+
+
+        .nav2 {
+            display: flex;
+            flex-direction: row;
+            gap: 1rem;
+            justify-content: left;
+            align-items: center;
+            background-color: rgb(43, 40, 40);
+            /* margin: 0.5rem; */
+            color: white;
+            padding: 0.5rem;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            min-height: 60vh;
+            width: 50vw;
+            margin: auto;
+
+        }
+
+
+        .one,
+        .two,
+        .three,
+        .four,
+        .five,
+        .six {
+            /* border: 1px solid ; */
+            padding: 0.3rem;
+            border: 4px solid rgb(109, 58, 58);
+            margin: 1rem;
+            border-radius: 1rem;
+            background-color: burlywood;
+
+
+
+        }
+
+        .one {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+
+
+        }
+
+        .two {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .three {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .four {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .five {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .six {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+
+
+        .wrapper {
+            background-image: url(MC_5_exclusive_content4_HQ_53429fa161.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            min-height: 85vh;
+            background-size: cover;
+        }
+
+
+
+        /* .image {
+            text-align: center;
+        }
+
+        .image img {
+
+            margin: auto;
+            width: 30%;
+            height: 30%;
+            text-align: center;
+        } */
+
+        .footer {
+            background-color: #111;
+            color: #fff;
+            text-align: center;
+            padding: 15px 10px;
+            font-size: 14px;
+
+        }
+
+        .footer p {
+            margin: 0;
+            line-height: 1.5;
+        }
+
+
+        @media (max-width: 600px) {
+            main {
+                grid-template-columns: 1fr;
+                width: 80vw;
+
+            }
+
+            .nav2 {
+                display: none;
+            }
+
+            .nav img {
+                display: none;
+            }
+
+        }
+
+        @media (min-width: 601px) and (max-width: 992px) {
+            main {
+                grid-template-columns: 1fr 1fr 1fr;
+                width: 80vw;
+            }
+
+            .nav img {
+                width: 80px;
+            }
+
+            .nav {
+                font-size: 1rem;
+            }
+
+            .nav2 {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+        }
+
+        @media (min-width: 993px) {
+            main {
+                grid-template-columns: 1fr 1fr 1fr;
+                width: 70vw;
+            }
+        }
+
+
+
+
+
+        .email-box {
+            background-color: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            text-align: center;
+            padding: 1rem;
+            margin: 1rem auto;
+            max-width: 400px;
+            border-radius: 10px;
+            font-family: sans-serif;
+        }
+
+        .email-box p {
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .email-form {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .email-form input {
+            padding: 0.4rem 0.6rem;
+            border-radius: 5px;
+            border: none;
+            flex: 1;
+            max-width: 250px;
+        }
+
+        .email-form button {
+            padding: 0.4rem 0.8rem;
+            background-color: goldenrod;
+            border: none;
+            border-radius: 5px;
+            color: #fff;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+
+        .email-form button:hover {
+            background-color: darkgoldenrod;
+        }
+
+        /* Mobile adjustment */
+        @media (max-width: 600px) {
+            .email-form {
+                flex-direction: column;
+            }
+
+            .email-form input,
+            .email-form button {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="nav">
+            <img src="download.jpg"><span> MODERN COMBAT 5 </span>
+        </div>
+        <div class="nav2">
+            <div></div>
+            <div>About</div>
+            <div>Portfolio </div>
+            <div>Blog</div>
+        </div>
+
+
+    </header>
+
+
+
+
+    <div class="wrapper">
+        <main>
+            <div class="one">
+                <h3>Gear</h3>
+                <p>Armor Cores (like Ethereal, Indomitable, and Berserker Rage) that drastically alter your playstyle.
+                    <!-- Learn
+                    how to obtain, upgrade (MK1 to MK5), and combine cores for the ultimate tactical advantage on the
+                    battlefield.</p> -->
+            </div>
+
+            <div class="two">
+                <h3>Weapons</h3>
+                <p>Explore comprehensive stats for every primary and secondary weapon in the game, from Assault Rifles
+                    to
+                    Snipers.
+                    <!-- View recommended attachments (barrel, grip, optic) for each weapon to maximize damage,
+                    range,
+                    and accuracy for competitive play.</p> -->
+            </div>
+            <div class="three">
+                <h3>Missions</h3>
+                <p>Walkthroughs for every single-player mission across Tokyo and Venice
+                    <!-- Find tips and precise steps to
+                    achieve the coveted 3-Star rating in every mission, including the challenging Spec-Ops objectives,
+                    for -->
+                    for maximum XP and rewards.
+                </p>
+            </div>
+            <div class="four">
+                <h3>Classes</h3>
+                <p>A complete resource for all 10+ classes, including Assault, Heavy, Recon, Sniper, and Bounty Hunter.
+                    <!-- Discover the full skill tree, unlock paths, and specialized abilities for each role to find the
+                    perfect
+                    fit for your multiplayer strategy.</p> -->
+            </div>
+            <div class="five">
+                <h3>Player Leagues</h3>
+                <!-- <p>Understand the League system (Bronze to Diamond) and how your performance in Ranked PvP affects your
+                    standing. -->
+                We provide strategies to quickly climb the leaderboards and detail the valuable credit and
+                weapon pack rewards you earn at the end of each season.</p>
+            </div>
+            <div class="six">
+                <h3>Tournaments</h3>
+                <p> Get the latest schedules and strategic breakdowns for rotating events like High Roller, Community
+                    Events, and exclusive tournaments.
+                    <!-- Learn the specific goals and best loadouts to win unique weapon
+                    skins, armors, and prestige rewards.</p> -->
+            </div>
+
+
+
+        </main>
+        <div class="email-box">
+            <p>Enter your email for free credits</p>
+            <div class="email-form">
+                <input type="email" placeholder="Enter your email" />
+                <button type="button">Claim</button>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="footer">
+        <p>
+            Modern Combat 5 (MC5) is a fast-paced first-person shooter that delivers intense multiplayer battles and
+            immersive single-player missions. Players can choose from various soldier classes, customize weapons, and
+            team up with friends for tactical gameplay. Whether you're storming enemy bases or competing in ranked
+            matches, MC5 offers non-stop action and stunning graphics.
+            © 2025 MC5 Fan Site. All rights reserved.
+        </p>
+    </footer>
+</body>
+
+</html>
